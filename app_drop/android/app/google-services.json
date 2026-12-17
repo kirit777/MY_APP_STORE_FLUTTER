@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922553140182",
+    "project_id": "appvault-store-32c73",
+    "storage_bucket": "appvault-store-32c73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922553140182:android:74a95e8da774db6f819a77",
+        "android_client_info": {
+          "package_name": "com.appdrop.app_drop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM93rEvCBMsa7jfxV1CcmkTt6Cjcj-YSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
